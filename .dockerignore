@@ -1,0 +1,36 @@
+# Git
+.git/
+.gitignore
+
+# Python
+venv/
+.venv/
+python==3.9/
+env/
+ENV/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+
+# Development
+.pytest_cache/
+.coverage
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Documentation
+README.md
+docs/

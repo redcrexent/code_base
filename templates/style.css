@@ -1,0 +1,11 @@
+.header img {
+    float: left;
+    width: 50px;
+    height: 50px;
+   
+}
+.header h1 {
+    position: relative;
+        top: 180px;
+    left: 300x;
+}
